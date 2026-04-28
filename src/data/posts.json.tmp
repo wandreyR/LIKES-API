@@ -1,0 +1,30 @@
+[
+  {
+    "id": "9449afa1-85f2-4c11-8f80-76cd4e1d6ce9",
+    "title": "Bem-vindo!",
+    "content": "Este é o primeiro post da rede.",
+    "likes": 52,
+    "createdAt": "2026-04-28T01:29:26.529Z"
+  },
+  {
+    "id": "80aeb339-bdc2-41fd-a31e-98b64124db16",
+    "title": "Dicas de Node.js",
+    "content": "Use async/await sempre que possível.",
+    "likes": 0,
+    "createdAt": "2026-04-28T01:29:26.530Z"
+  },
+  {
+    "id": "a80835fc-332b-471c-8b5e-69d71bda7724",
+    "title": "Sobre filas",
+    "content": "Filas ajudam a desacoplar produtores e consumidores.",
+    "likes": 0,
+    "createdAt": "2026-04-28T01:29:26.530Z"
+  },
+  {
+    "id": "9cede73e-4f6d-4d5e-be43-d9c0b19ca9c1",
+    "title": "Cache 101",
+    "content": "Use cache para acelerar leituras frequentes.",
+    "likes": 0,
+    "createdAt": "2026-04-28T01:29:26.530Z"
+  }
+]
